@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed Samir — Portfolio + IP Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">AS</div>
+        <span class="brand-name">Ahmed Samir</span>
+      </div>
+      <nav class="primary-nav" aria-label="Primary">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">🌓</button>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Data Analyst & AI/ML Practitioner</h1>
+          <p class="lead">Detail-oriented analyst with 2+ years of experience in data cleaning, visualization, and interpretation. Skilled in Python, Machine Learning, Deep Learning, and NLP.</p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="mailto:Samerahmed496@gmail.com">Hire Me</a>
+          </div>
+          <ul class="contact-list" aria-label="Contacts">
+            <li>📍 Banha, Qalyubia, Egypt</li>
+            <li>✉️ <a href="mailto:Samerahmed496@gmail.com">Samerahmed496@gmail.com</a></li>
+            <li>🔗 <a href="https://www.linkedin.com/in/ahmed-samir-5142a833a" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li>📱 <a href="tel:+201147199516">+20 114 719 9516</a></li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <div class="avatar">
+            <img src="/assets/avatar.png" alt="Ahmed Samir" />
+          </div>
+          <div class="badges">
+            <span class="badge">Python</span>
+            <span class="badge">Machine Learning</span>
+            <span class="badge">Deep Learning</span>
+            <span class="badge">NLP</span>
+            <span class="badge">Data Viz</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Projects</h2>
+          <p>Selected work spanning supervised learning, model evaluation, and NLP applications.</p>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section alt">
+      <div class="container">
+        <div class="section-head"><h2>Professional Experience</h2></div>
+        <article class="timeline-card">
+          <div class="timeline-left">
+            <h3>AI Instructor</h3>
+            <p class="meta">The American White House, Egypt · Jan 2024 – Present</p>
+          </div>
+          <ul class="timeline-right">
+            <li>Designed and delivered AI training sessions and workshops.</li>
+            <li>Developed curricula covering AI concepts and applications.</li>
+            <li>Guided learners to implement ML/DL projects in Python.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Skills & Tools</h2></div>
+        <div class="skills-grid">
+          <div class="skill-card"><h3>Programming</h3><ul><li>Python (Pandas, NumPy, scikit-learn)</li><li>Jupyter Notebook</li><li>Git & GitHub</li></ul></div>
+          <div class="skill-card"><h3>Machine Learning</h3><ul><li>Regression & Classification</li><li>Random Forest, KNN</li><li>Metrics & Evaluation</li></ul></div>
+          <div class="skill-card"><h3>DL & NLP</h3><ul><li>Neural Networks</li><li>Text preprocessing</li><li>Applied NLP</li></ul></div>
+          <div class="skill-card"><h3>Data Analysis & Viz</h3><ul><li>Cleaning & Manipulation</li><li>Statistical Analysis</li><li>Matplotlib, Seaborn, Excel</li></ul></div>
+          <div class="skill-card"><h3>Soft Skills</h3><ul><li>Analytical Thinking</li><li>Team Collaboration</li><li>Project Management</li><li>Problem-Solving & Creative Design</li></ul></div>
+          <div class="skill-card"><h3>Languages</h3><ul><li>Arabic (Native)</li><li>English (Fluent)</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container">
+        <div class="section-head"><h2>Education & Certifications</h2></div>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <h3>BSc in Computer & Artificial Intelligence</h3>
+            <p class="meta">Benha University, Egypt · 2019–2023</p>
+            <p>Major: Artificial Intelligence · GPA: 3.00/4.00 (Very Good)</p>
+          </article>
+          <article class="edu-card">
+            <h3>Key Certifications</h3>
+            <ul>
+              <li>Supervised Machine Learning — DeepLearning.AI & Stanford (Coursera)</li>
+              <li>Introduction to Deep Learning — Mahara-Tech</li>
+              <li>Applied Deep Learning — Mahara-Tech</li>
+              <li>Git and GitHub — Data Science 365</li>
+              <li>Data Analysis (Basic to Advanced) — Creativa Benha</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Contact</h2><p>Let’s build something impactful. I’m open to roles in Data Analysis, ML Engineering, and AI Education.</p></div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-row"><label for="name">Name</label><input id="name" name="name" type="text" required /></div>
+          <div class="form-row"><label for="email">Email</label><input id="email" name="email" type="email" required /></div>
+          <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea></div>
+          <button class="btn" type="submit">Send</button>
+          <p class="form-note">This form sends via backend to your Gmail using SMTP.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ahmed Samir. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script>
+    // Track visit on page load
+    (async () => { try { const r = await fetch('/track', { method: 'POST' }); console.log('Track:', await r.json()); } catch (e) { console.error('Track failed', e); } })();
+
+    // Contact form submit
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const body = { name: form.name.value, email: form.email.value, message: form.message.value };
+      try {
+        const res = await fetch('/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        const json = await res.json();
+        if (json.ok) { alert('Message sent!'); form.reset(); }
+        else { alert('Failed: ' + (json.error || 'Unknown error')); }
+      } catch (err) { alert('Request error: ' + err.message); }
+    });
+  </script>
+</body>
+</html>
